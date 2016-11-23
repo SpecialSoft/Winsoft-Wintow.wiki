@@ -1,4 +1,4 @@
- **## Here you can see all the available commands:**
+ **Here you can see all the available commands:**
 1. For setting status:
   The first part of the command is "s-" for specifying that you are going to set the status.
   Next you have to specify the status you are going to set:
