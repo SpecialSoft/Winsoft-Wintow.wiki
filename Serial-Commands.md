@@ -3,7 +3,7 @@
   The first part of the command is "s-" for specifying that you are going to set the status.
   Next you have to specify the status you are going to set:
   * Loading status:
-    Sdd "l-" next to the "s-" command, and then the loader index.
+    Add "l-" next to the "s-" command, and then the loader index.
   * Hearing status:
     Add "-h" next to the "s-" command, and then the audio level (%).
   * Listening status:
